@@ -1,0 +1,555 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Gyan Nova With Sandeep - UP and Bihar B.Ed Notes, University Wise Study Material, CTET, UP TET and STET preparation.">
+<title>Gyan Nova With Sandeep | B.Ed Notes</title>
+
+<style>
+*{
+box-sizing:border-box;
+margin:0;
+padding:0;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:#f4f6fb;
+color:#17213b;
+}
+
+header{
+background:#fff;
+padding:16px 5%;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:15px;
+box-shadow:0 2px 10px #0001;
+position:sticky;
+top:0;
+z-index:5;
+}
+
+.logo{
+font-size:21px;
+font-weight:900;
+color:#193b91;
+}
+
+.logo span{
+color:#f3ad00;
+}
+
+nav{
+display:flex;
+align-items:center;
+flex-wrap:wrap;
+gap:15px;
+}
+
+nav a{
+text-decoration:none;
+color:#222;
+font-size:13px;
+font-weight:bold;
+}
+
+nav a:hover{
+color:#1d4eaa;
+}
+
+.hero{
+margin:20px auto;
+width:92%;
+padding:45px 18px;
+border-radius:18px;
+background:linear-gradient(120deg,#13276d,#2872df);
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:29px;
+margin-bottom:12px;
+}
+
+.hero p{
+line-height:1.8;
+font-size:15px;
+}
+
+.hero button{
+background:#ffda24;
+border:0;
+padding:13px 22px;
+border-radius:8px;
+font-weight:bold;
+margin-top:18px;
+cursor:pointer;
+}
+
+.container{
+width:92%;
+max-width:1100px;
+margin:32px auto;
+}
+
+.heading{
+font-size:23px;
+color:#183778;
+margin-bottom:18px;
+}
+
+.categories{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:12px;
+}
+
+.category{
+background:white;
+padding:20px 8px;
+border-radius:12px;
+text-align:center;
+font-weight:bold;
+box-shadow:0 3px 12px #0001;
+}
+
+.category div{
+font-size:28px;
+margin-bottom:9px;
+}
+
+.universities{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:14px;
+}
+
+.uni{
+background:white;
+padding:20px 12px;
+border-radius:13px;
+text-align:center;
+box-shadow:0 3px 12px #0001;
+}
+
+.uni h3{
+color:#1c3f91;
+font-size:17px;
+margin-bottom:8px;
+}
+
+.uni p{
+font-size:12px;
+color:#666;
+line-height:1.5;
+}
+
+.uni button{
+margin-top:13px;
+background:#1d4eaa;
+color:white;
+border:0;
+border-radius:7px;
+padding:10px 14px;
+cursor:pointer;
+}
+
+.search{
+width:100%;
+padding:14px;
+border:1px solid #ddd;
+border-radius:9px;
+font-size:15px;
+margin-bottom:18px;
+}
+
+.notes{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+}
+
+.note{
+background:white;
+border-radius:13px;
+padding:18px;
+box-shadow:0 3px 12px #0001;
+}
+
+.note h3{
+color:#1b3c88;
+margin-bottom:9px;
+}
+
+.note p{
+font-size:13px;
+color:#666;
+line-height:1.6;
+}
+
+.note button{
+background:#1748a2;
+color:white;
+padding:11px;
+border:0;
+border-radius:7px;
+width:100%;
+margin-top:13px;
+cursor:pointer;
+}
+
+.contact{
+background:#e4edff;
+padding:28px 15px;
+text-align:center;
+border-radius:15px;
+}
+
+.contact p{
+margin-top:10px;
+}
+
+.contact a{
+display:inline-block;
+margin:12px 5px 0;
+padding:12px 20px;
+background:#168b50;
+color:white;
+text-decoration:none;
+border-radius:8px;
+font-weight:bold;
+}
+
+.contact .call{
+background:#1748a2;
+}
+
+footer{
+background:#142451;
+color:white;
+text-align:center;
+padding:27px 12px;
+line-height:2;
+margin-top:35px;
+}
+
+footer h2{
+font-size:21px;
+}
+
+footer p{
+font-size:13px;
+color:#dce5ff;
+}
+
+footer a{
+color:white;
+text-decoration:none;
+}
+
+footer a:hover{
+text-decoration:underline;
+}
+
+/* Mobile Design */
+@media(max-width:650px){
+
+header{
+flex-direction:column;
+gap:12px;
+padding:15px 8px;
+}
+
+.logo{
+font-size:19px;
+}
+
+nav{
+justify-content:center;
+gap:12px;
+}
+
+nav a{
+font-size:12px;
+}
+
+.hero{
+padding:30px 14px;
+}
+
+.hero h1{
+font-size:22px;
+}
+
+.hero p{
+font-size:13px;
+}
+
+.container{
+margin:25px auto;
+}
+
+.heading{
+font-size:20px;
+}
+
+.categories{
+grid-template-columns:repeat(2,1fr);
+gap:10px;
+}
+
+.category{
+padding:16px 6px;
+font-size:13px;
+}
+
+.universities{
+grid-template-columns:repeat(2,1fr);
+gap:10px;
+}
+
+.uni{
+padding:15px 8px;
+}
+
+.uni h3{
+font-size:15px;
+}
+
+.uni p{
+font-size:11px;
+}
+
+.uni button{
+font-size:12px;
+padding:9px 10px;
+}
+
+.notes{
+grid-template-columns:1fr;
+}
+
+.contact{
+padding:24px 12px;
+}
+
+footer h2{
+font-size:18px;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">GYAN <span>NOVA</span></div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#courses">Courses</a>
+<a href="#university">University</a>
+<a href="about.html">About Us</a>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<h1>GYAN NOVA WITH SANDEEP</h1>
+
+<p>आपकी पढ़ाई का भरोसेमंद साथी।</p>
+
+<p>UP & Bihar B.Ed | CTET | UP TET | STET</p>
+
+<button onclick="document.getElementById('courses').scrollIntoView({behavior:'smooth'})">
+Explore Courses
+</button>
+
+</section>
+
+<section class="container" id="courses">
+
+<h2 class="heading">Browse Categories</h2>
+
+<div class="categories">
+
+<div class="category"><div>🎓</div>UP B.Ed</div>
+<div class="category"><div>🎓</div>Bihar B.Ed</div>
+<div class="category"><div>📚</div>CTET</div>
+<div class="category"><div>📝</div>UP TET</div>
+<div class="category"><div>🏆</div>STET</div>
+<div class="category"><div>📄</div>Model Papers</div>
+<div class="category"><div>⬇️</div>Free PDF</div>
+<div class="category"><div>🏫</div>All University</div>
+
+</div>
+</section>
+
+<section class="container" id="university">
+
+<h2 class="heading">University Wise B.Ed Notes</h2>
+
+<input
+class="search"
+id="search"
+placeholder="Search University..."
+oninput="filter()"
+>
+
+<div class="universities" id="uniList">
+
+<div class="uni">
+<h3>CCSU</h3>
+<p>Chaudhary Charan Singh University, Meerut</p>
+<button onclick="choose('CCSU')">View Notes</button>
+</div>
+
+<div class="uni">
+<h3>BU</h3>
+<p>Bundelkhand University, Jhansi</p>
+<button onclick="choose('BU')">View Notes</button>
+</div>
+
+<div class="uni">
+<h3>PRSU</h3>
+<p>Prof. Rajendra Singh University, Prayagraj</p>
+<button onclick="choose('PRSU')">View Notes</button>
+</div>
+
+<div class="uni">
+<h3>RMLAU</h3>
+<p>Dr. Ram Manohar Lohia Avadh University</p>
+<button onclick="choose('RMLAU')">View Notes</button>
+</div>
+
+<div class="uni">
+<h3>VBSPU</h3>
+<p>Veer Bahadur Singh Purvanchal University</p>
+<button onclick="choose('VBSPU')">View Notes</button>
+</div>
+
+<div class="uni">
+<h3>Other Universities</h3>
+<p>UP और Bihar की अन्य B.Ed Universities</p>
+<button onclick="choose('Other Universities')">View Notes</button>
+</div>
+
+</div>
+</section>
+
+<section class="container" id="materials">
+
+<h2 class="heading">Study Materials</h2>
+
+<div class="notes">
+
+<div class="note">
+<h3>B.Ed 1st Year</h3>
+<p>Important Questions और Notes</p>
+<button onclick="contact()">Enquire Now</button>
+</div>
+
+<div class="note">
+<h3>B.Ed 2nd Year</h3>
+<p>Complete Study Material</p>
+<button onclick="contact()">Enquire Now</button>
+</div>
+
+<div class="note">
+<h3>CTET & TET</h3>
+<p>Exam Preparation Material</p>
+<button onclick="contact()">Enquire Now</button>
+</div>
+
+</div>
+</section>
+
+<section class="container contact" id="contact">
+
+<h2>Need Study Materials?</h2>
+
+<p>Gyan Nova With Sandeep से संपर्क करें।</p>
+
+<a href="https://wa.me/919296971377" target="_blank">
+WhatsApp Contact
+</a>
+
+<a class="call" href="tel:+919296971377">
+Call: 9296971377
+</a>
+
+</section>
+
+<footer>
+
+<h2>GYAN NOVA WITH SANDEEP</h2>
+
+<p>Education | B.Ed Notes | CTET | TET | STET</p>
+
+<p>
+📞 Mobile:
+<a href="tel:+919296971377">9296971377</a>
+</p>
+
+<p>
+💬 WhatsApp:
+<a href="https://wa.me/919296971377" target="_blank">Chat With Us</a>
+</p>
+
+<p>
+<a href="about.html">About Us</a>
+</p>
+
+<p>© 2026 Gyan Nova. All Rights Reserved.</p>
+
+</footer>
+
+<script>
+
+function filter(){
+
+let q=document.getElementById("search").value.toLowerCase();
+
+document.querySelectorAll(".uni").forEach(item=>{
+item.style.display=
+item.innerText.toLowerCase().includes(q)?"":"none";
+});
+
+}
+
+function choose(name){
+
+if(name==='BU' || name==='CCSU' || name==='PRSU'){
+
+window.location.href='subjects.html?university='+encodeURIComponent(name);
+
+}else{
+
+alert('इस University के Notes जल्द उपलब्ध होंगे।');
+
+}
+
+}
+
+function contact(){
+
+document.getElementById("contact").scrollIntoView({behavior:"smooth"});
+
+}
+
+</script>
+
+</body>
+</html>

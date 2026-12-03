@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Study Notes | Gyan Nova With Sandeep</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+font-family:Arial,sans-serif;
+background:#f4f6fb;
+color:#17213b;
+}
+header{
+background:linear-gradient(120deg,#13276d,#2872df);
+color:white;
+text-align:center;
+padding:30px 12px;
+}
+header h2{font-size:22px}
+header p{margin-top:10px;line-height:1.6}
+.container{
+width:92%;
+max-width:750px;
+margin:25px auto;
+}
+.back{
+display:inline-block;
+background:#193b91;
+color:white;
+padding:11px 17px;
+border-radius:8px;
+text-decoration:none;
+margin-bottom:15px;
+}
+.card{
+background:white;
+padding:20px;
+border-radius:14px;
+margin:15px 0;
+box-shadow:0 3px 12px #0001;
+}
+.card h3{
+color:#193b91;
+margin-bottom:12px;
+}
+.card p{line-height:1.8;font-size:14px}
+.note{
+background:#f0f3ff;
+padding:15px;
+border-radius:9px;
+margin:12px 0;
+line-height:1.7;
+}
+.btn{
+display:inline-block;
+padding:12px 18px;
+border-radius:8px;
+color:white;
+text-decoration:none;
+margin:10px 5px 0;
+background:#168b50;
+font-weight:bold;
+}
+.call{background:#193b91}
+.contact{text-align:center;background:#e4edff}
+footer{
+background:#142451;
+color:white;
+text-align:center;
+padding:22px;
+margin-top:35px;
+line-height:1.8;
+}
+@media(max-width:600px){
+header h2{font-size:19px}
+.card{padding:17px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>GYAN NOVA WITH SANDEEP</h2>
+<p id="university">B.Ed Study Material</p>
+<h3 id="course" style="color:white;margin-top:12px"></h3>
+</header>
+
+<div class="container">
+
+<a class="back" href="index.html#university">← Back to Home</a>
+
+<div class="card">
+<h3>📚 आपका Study Material</h3>
+<p>इस पेज पर चुने गए कोर्स की अध्ययन सामग्री उपलब्ध कराई जाएगी।</p>
+</div>
+
+<div class="card">
+<h3>📖 Subject-wise Notes PDF</h3>
+<div class="note">
+<strong>Study Notes</strong>
+<p>नोट्स जल्द ही उपलब्ध होंगे।</p>
+</div>
+</div>
+
+<div class="card">
+<h3>📝 Important Questions</h3>
+<div class="note">
+<strong>परीक्षा के महत्वपूर्ण प्रश्न</strong>
+<p>प्रश्न जल्द ही उपलब्ध कराए जाएँगे।</p>
+</div>
+</div>
+
+<div class="card">
+<h3>📄 Model Papers</h3>
+<div class="note">
+<strong>Model Question Papers</strong>
+<p>मॉडल पेपर जल्द ही उपलब्ध होंगे।</p>
+</div>
+</div>
+
+<div class="card contact">
+<h3>Notes की जरूरत है?</h3>
+<p>अधिक जानकारी के लिए WhatsApp या Call करें।</p>
+
+<a class="btn" href="https://wa.me/919296971377" target="_blank">WhatsApp</a>
+
+<a class="btn call" href="tel:+919296971377">Call Us</a>
+</div>
+
+</div>
+
+<footer>
+<h3 style="color:white">GYAN NOVA WITH SANDEEP</h3>
+<p>Education | B.Ed Notes | CTET | TET | STET</p>
+<p>© 2026 Gyan Nova. All Rights Reserved.</p>
+</footer>
+
+<script>
+const params=new URLSearchParams(window.location.search);
+const university=params.get('university') || 'BU';
+const course=params.get('course') || 'B.Ed Study Notes';
+
+const names={
+BU:'Bundelkhand University, Jhansi',
+CCSU:'Chaudhary Charan Singh University, Meerut',
+PRSU:'रज्जू भैया यूनिवर्सिटी, प्रयागराज'
+};
+
+document.getElementById('university').textContent=
+names[university] || 'Gyan Nova With Sandeep';
+
+document.getElementById('course').textContent=course;
+</script>
+
+</body>
+</html>
